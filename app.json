@@ -8,9 +8,12 @@
     "scheme": "openbasket",
     "userInterfaceStyle": "automatic",
     "ios": {
-      "supportsTablet": true
+      "supportsTablet": true,
+      "bundleIdentifier": "com.kopfdreher.openbasket",
+      "usesAppleSignIn": true
     },
     "android": {
+      "package": "com.kopfdreher.openbasket",
       "adaptiveIcon": {
         "backgroundColor": "#E6F4FE",
         "foregroundImage": "./assets/images/android-icon-foreground.png",
@@ -37,6 +40,20 @@
       "expo-sqlite",
       "expo-secure-store",
       "expo-localization",
+      "expo-apple-authentication",
+      [
+        "expo-camera",
+        {
+          "cameraPermission": "Allow $(PRODUCT_NAME) to access your camera to scan receipts."
+        }
+      ],
+      [
+        "expo-image-picker",
+        {
+          "photosPermission": "Allow $(PRODUCT_NAME) to access your photos to upload receipts.",
+          "cameraPermission": "Allow $(PRODUCT_NAME) to access your camera to scan receipts."
+        }
+      ],
       "@react-native-google-signin/google-signin"
     ],
     "experiments": {
