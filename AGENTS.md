@@ -39,3 +39,8 @@ Docs: https://docs.expo.dev/eas/index.md
 - If `ios/` and `android/` directories do not exist, they are generated (Continuous Native Generation). Never create or edit them by hand — configure native behavior in `app.json` and config plugins.
 - Expo Go only includes its bundled native modules. After adding a library with native code, the app needs a development build: `npx expo run:ios|android` locally, or `eas build --profile development`.
 - Prefer recommended Expo modules over third-party libraries, and check your available skills before adding dependencies. Docs: https://docs.expo.dev/versions/latest/index.md
+
+## Current Status & Next Steps
+
+- **Completed**: Project scaffolded with `pnpm`, EAS configured (`eas.json`, `app.json` plugins/bundle IDs), iOS dev client built, `lib/supabase.ts` + `contexts/AuthContext.tsx` + root providers/route guard in `app/_layout.tsx`, placeholder `app/(auth)/sign-in.tsx`.
+- **Next**: Wire up sign-in methods in `app/(auth)/sign-in.tsx` (Email/Password or Magic Link, Apple Sign-In, Google Sign-In) with Supabase Auth, then build the receipt capture/scoring flow (see `ROADMAP.md`).
