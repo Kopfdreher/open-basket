@@ -1,0 +1,122 @@
+[
+  {
+    "id": "apple",
+    "name": "Apple",
+    "aliases": ["apple", "apples", "apfel", "äpfel", "pomme", "pommes", "manzana"],
+    "nutriScore": "a",
+    "novaGroup": 1,
+    "greenScore": "a"
+  },
+  {
+    "id": "banana",
+    "name": "Banana",
+    "aliases": ["banana", "bananas", "banane", "bananen", "plátano"],
+    "nutriScore": "a",
+    "novaGroup": 1,
+    "greenScore": "b"
+  },
+  {
+    "id": "orange",
+    "name": "Orange",
+    "aliases": ["orange", "oranges", "naranja"],
+    "nutriScore": "a",
+    "novaGroup": 1,
+    "greenScore": "b"
+  },
+  {
+    "id": "tomato",
+    "name": "Tomato",
+    "aliases": ["tomato", "tomatoes", "tomate", "tomaten", "cherry tomato", "cherry tomatoes"],
+    "nutriScore": "a",
+    "novaGroup": 1,
+    "greenScore": "a"
+  },
+  {
+    "id": "potato",
+    "name": "Potato",
+    "aliases": ["potato", "potatoes", "kartoffel", "kartoffeln", "pomme de terre", "patata"],
+    "nutriScore": "a",
+    "novaGroup": 1,
+    "greenScore": "a"
+  },
+  {
+    "id": "onion",
+    "name": "Onion",
+    "aliases": ["onion", "onions", "zwiebel", "zwiebeln", "oignon", "cebolla"],
+    "nutriScore": "a",
+    "novaGroup": 1,
+    "greenScore": "a"
+  },
+  {
+    "id": "carrot",
+    "name": "Carrot",
+    "aliases": ["carrot", "carrots", "karotte", "karotten", "möhre", "carotte", "zanahoria"],
+    "nutriScore": "a",
+    "novaGroup": 1,
+    "greenScore": "a"
+  },
+  {
+    "id": "cucumber",
+    "name": "Cucumber",
+    "aliases": ["cucumber", "cucumbers", "gurke", "gurken", "concombre", "pepino"],
+    "nutriScore": "a",
+    "novaGroup": 1,
+    "greenScore": "a"
+  },
+  {
+    "id": "lettuce",
+    "name": "Lettuce",
+    "aliases": ["lettuce", "salat", "kopfsalat", "laitue", "lechuga", "spinach", "spinat"],
+    "nutriScore": "a",
+    "novaGroup": 1,
+    "greenScore": "a"
+  },
+  {
+    "id": "pepper",
+    "name": "Bell Pepper",
+    "aliases": ["pepper", "bell pepper", "paprika", "poivron", "pimiento"],
+    "nutriScore": "a",
+    "novaGroup": 1,
+    "greenScore": "a"
+  },
+  {
+    "id": "avocado",
+    "name": "Avocado",
+    "aliases": ["avocado", "avocados", "avocat", "aguacate"],
+    "nutriScore": "a",
+    "novaGroup": 1,
+    "greenScore": "c"
+  },
+  {
+    "id": "lemon",
+    "name": "Lemon",
+    "aliases": ["lemon", "lemons", "zitrone", "zitronen", "citron", "limón"],
+    "nutriScore": "a",
+    "novaGroup": 1,
+    "greenScore": "b"
+  },
+  {
+    "id": "garlic",
+    "name": "Garlic",
+    "aliases": ["garlic", "knoblauch", "ail", "ajo"],
+    "nutriScore": "a",
+    "novaGroup": 1,
+    "greenScore": "a"
+  },
+  {
+    "id": "broccoli",
+    "name": "Broccoli",
+    "aliases": ["broccoli", "brokkoli", "brocoli", "brócoli"],
+    "nutriScore": "a",
+    "novaGroup": 1,
+    "greenScore": "a"
+  },
+  {
+    "id": "strawberry",
+    "name": "Strawberry",
+    "aliases": ["strawberry", "strawberries", "erdbeere", "erdbeeren", "fraise", "fresa"],
+    "nutriScore": "a",
+    "novaGroup": 1,
+    "greenScore": "b"
+  }
+]
