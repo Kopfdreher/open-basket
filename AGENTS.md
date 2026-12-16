@@ -42,5 +42,6 @@ Docs: https://docs.expo.dev/eas/index.md
 
 ## Current Status & Next Steps
 
-- **Completed**: Project scaffolded with `pnpm`, EAS configured (`eas.json`, `app.json` plugins/bundle IDs), iOS dev client built, `lib/supabase.ts` + `contexts/AuthContext.tsx` + root providers/route guard in `app/_layout.tsx`, placeholder `app/(auth)/sign-in.tsx`.
+- **Completed**: Project scaffolded with `pnpm`, EAS configured (`eas.json`, `app.json` plugins/bundle IDs), iOS dev client built, `lib/supabase.ts` + `contexts/AuthContext.tsx` + root providers/route guard in `app/_layout.tsx`, placeholder `app/(auth)/sign-in.tsx`, and server API routes (`app/api/extract-receipt+api.ts`, `app/api/delete-account+api.ts`).
 - **Next**: Wire up sign-in methods in `app/(auth)/sign-in.tsx` (Email/Password or Magic Link, Apple Sign-In, Google Sign-In) with Supabase Auth, then build the receipt capture/scoring flow (see `ROADMAP.md`).
+- **Reference Project**: Match the behavior and architecture of the original Vue app in `../score-my-receipt/` (including using the Open Food Facts / Open Prices API for receipt extraction). Keep all code self-contained in `open-basket`—never import files from `../score-my-receipt/`.

@@ -264,6 +264,9 @@ onlyBuiltDependencies:
   - `pnpm` workspace, EAS config (`eas.json`, `app.json` plugins/bundle IDs), and iOS dev client build.
   - Jest config (`jest-expo`) in `package.json`.
   - Supabase client (`lib/supabase.ts`), `AuthContext` (`contexts/AuthContext.tsx`), root providers & route guard (`app/_layout.tsx`), and placeholder `app/(auth)/sign-in.tsx`.
+  - Server API routes (`app/api/extract-receipt+api.ts` using Open Food Facts / Open Prices API, and `app/api/delete-account+api.ts`).
 - **Next**:
   - Wire up sign-in methods in `app/(auth)/sign-in.tsx` (Email/Password or Magic Link, Apple Sign-In, Google Sign-In) with Supabase Auth.
   - Proceed with Phase 1–2 receipt capture, OCR/review, and scoring flow.
+- **Reference Project**:
+  - Match the behavior and architecture of the original Vue app in `../score-my-receipt/` (without importing any files from it; all code remains self-contained in `open-basket`).
